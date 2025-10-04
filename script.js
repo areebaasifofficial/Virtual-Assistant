@@ -45,6 +45,9 @@ function takeCommand(message){
     else if(message.includes("who are you")){
         speak("I'm Sifra a Virtual Assistant Created by Areeba Mam")
     }
+    else if(message.includes("thankyou")){
+        speak("You're welcome!If you need anything,I'm here for you!")
+    }
     else if(message.includes("how are you")){
         speak("I'm Fine Mam, thankyou")
     }
