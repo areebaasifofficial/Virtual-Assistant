@@ -83,8 +83,9 @@ function takeCommand(message){
         speak("opening calculator...")
         window.open("calculator://")
     }
-    else{
-        speak(`this is what i found on internet regarding ${message}`)
-        window.open(`https://www.google.com/search?q=${message}`)
+    else {
+        let finaltext="this is what i found on internet regarding" + message.replace("shipra","") || message.replace("shifra","")
+        speak(finaltext)
+        window.open(`https://www.google.com/search?q=${message.replace("shipra","")}`,"_blank")
     }
 }
